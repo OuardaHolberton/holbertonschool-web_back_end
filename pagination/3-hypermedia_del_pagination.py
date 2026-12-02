@@ -63,3 +63,4 @@ class Server:
             "data": data,
             "page_size": len(data),
             "next_index": current,
+        }
