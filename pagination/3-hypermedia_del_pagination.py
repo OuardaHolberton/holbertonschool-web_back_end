@@ -41,7 +41,7 @@ class Server:
             }
         return self.__indexed_dataset
 
-       def get_hyper_index(self, index: int = None, page_size: int = 10) -> Dict:
+    def get_hyper_index(self, index: int = None, page_size: int = 10) -> Dict:
         """Return a page that stays consistent even after deletions.
         """
         indexed = self.indexed_dataset()
@@ -63,5 +63,3 @@ class Server:
             "data": data,
             "page_size": len(data),
             "next_index": current,
-        }
-    
